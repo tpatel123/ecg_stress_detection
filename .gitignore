@@ -1,0 +1,8 @@
+pcb/.history/
+*.kicad_prl
+*-backups/
+*.lck
+*.raw
+*.log
+*.net
+.DS_Store
