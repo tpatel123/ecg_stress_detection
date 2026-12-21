@@ -21,3 +21,8 @@ Communications: SPI, UART, Bluetooth Low Energy
 
 
 Signal Acquisition --> ADC --> Real-time Processing --> Stress Estimation--> Monitering Application
+
+
+Hardware Filtering 
+Low Pass- 42 Hz
+High Pass- 0.48 Hz
