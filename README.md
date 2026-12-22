@@ -29,3 +29,4 @@ LTspcice results
 - AD620 modeled as voltage controlled voltage source, 5.49 kohm resistor
 - Analog output --> -0.09, 0.50 V
 - ADC conditioning output --> 1.64-1.74 V 
+
