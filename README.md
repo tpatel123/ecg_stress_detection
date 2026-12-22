@@ -23,6 +23,9 @@ Communications: SPI, UART, Bluetooth Low Energy
 Signal Acquisition --> ADC --> Real-time Processing --> Stress Estimation--> Monitering Application
 
 
-Hardware Filtering 
-Low Pass- 42 Hz
-High Pass- 0.48 Hz
+LTspcice results
+- Low Pass- 42 Hz
+- High Pass- 0.48 Hz
+- AD620 modeled as voltage controlled voltage source, 5.49 kohm resistor
+- Analog output --> -0.09, 0.50 V
+- ADC conditioning output --> 1.64-1.74 V 
